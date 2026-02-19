@@ -1,0 +1,5 @@
+{
+  "name": "P3ky3listic Bias Terminal",
+  "description": "A professional-grade trading terminal implementing the P3ky3listic Bias strategy with institutional gap detection, multi-timeframe analysis, and Gemini-powered market reasoning.",
+  "requestFramePermissions": []
+}
